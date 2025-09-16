@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Muir - Professional Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: white;
+            color: #1e293b;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #2563eb;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            border-radius: 3px;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 30px;
+            border-left: 2px solid rgba(56, 189, 248, 0.3);
+            padding-left: 28px;
+            margin-left: 8px;
+        }
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            top: 5px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: white;
+            border: 3px solid #2563eb;
+            box-shadow: 0 0 10px rgba(37, 99, 235, 0.3);
+        }
+        .skill-pill {
+            display: inline-block;
+            background: rgba(37, 99, 235, 0.05);
+            color: #2563eb;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin: 4px;
+            font-size: 0.85rem;
+            border: 1px solid rgba(37, 99, 235, 0.1);
+            transition: all 0.3s ease;
+        }
+        .skill-pill:hover {
+            background: rgba(37, 99, 235, 0.1);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(37, 99, 235, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div id="particles-js" class="fixed inset-0 -z-10"></div>
+    <div class="container mx-auto px-4 py-12 max-w-5xl relative z-10">
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <h1 class="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-500 mb-4 tracking-tight">JOHN MUIR</h1>
+            <div class="flex flex-wrap justify-center gap-4 text-slate-600">
+                <span class="flex items-center"><i data-feather="mail" class="mr-2"></i> xyz@abc.com</span>
+                <span class="flex items-center"><i data-feather="map-pin" class="mr-2"></i> Bay Area, CA</span>
+                <span class="flex items-center"><i data-feather="linkedin" class="mr-2"></i> LinkedIn</span>
+                <span class="flex items-center"><i data-feather="phone" class="mr-2"></i> +1 222 222 2222</span>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section class="mb-12 p-6 bg-white rounded-xl border border-slate-200 shadow-md" data-aos="fade-up">
+            <h2 class="text-xl font-semibold mb-4 section-title">PROFESSIONAL SUMMARY</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Results-driven IT Engineer with nearly 5 years of experience in identity and access management (IAM), cloud security and automation. Expertise in designing and managing Okta IAM frameworks, optimizing IT infrastructure, and automating identity lifecycle processes, while ensuring the timely delivery of security solutions across global infrastructures. Skilled in troubleshooting enterprise systems, implementing security protocols and enhancing operational efficiency using scripting and cloud-based solutions.
+            </p>
+        </section>
+
+        <!-- Work Experience -->
+        <section class="mb-8" data-aos="fade-up">
+            <h2 class="text-xl font-semibold mb-6 section-title">WORK EXPERIENCE</h2>
+            
+            <!-- Cisco -->
+            <div class="timeline-item">
+                <h3 class="text-lg font-semibold">IT Engineer</h3>
+                <div class="flex flex-wrap justify-between text-slate-600 mb-3">
+                    <span>Cisco Systems, Inc. | USA</span>
+                    <span>July 2022 – 2024</span>
+                </div>
+                <ul class="list-none pl-0 space-y-3 text-slate-700">
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">▹</span>
+                        <span>
+                    <li>Designed and maintained Okta IAM systems, ensuring secure access for 1000+ users across global IT infrastructure.</li>
+                    <li>Automated user onboarding, offboarding, provisioning and deprovisioning using Okta Workflows, SCIM, API integrations and Okta Orchestration reducing manual effort by 60%.</li>
+                    <li>Implemented Single sign-on (SSO) solutions, enhancing authentication efficiency across 70+ enterprise applications.</li>
+                    <li>Optimized multi-factor authentication (MFA) policies, strengthening security posture and cutting unauthorized access attempts by 30%.</li>
+                    <li>Integrated Okta with SaaS applications and cloud platforms for centralized authentication, authorization and security management, reducing access provisioning time by 50% and improving user satisfaction.</li>
+                    <li>Leveraged AI-driven features in Freshdesk, such as automated ticket categorization and smart response suggestions, to streamline issue resolution and improve support efficiency.</li>
+                </ul>
+            </div>
+            
+            <!-- Radiant Logic -->
+            <div class="timeline-item">
+                <h3 class="text-lg font-semibold">Systems Engineer</h3>
+                <div class="flex flex-wrap justify-between text-slate-500 mb-2">
+                    <span>Radiant Logic | USA</span>
+                    <span>Dec 2019 – July 2022</span>
+                </div>
+                <ul class="list-none pl-0 space-y-3 text-slate-300">
+                    <li class="flex items-start">
+                        <span class="text-cyan-400 mr-2">▹</span>
+                        <span>
+                    <li>Installed, configured and optimized LDAP based Virtual Directory Servers (VDS), improving identity management efficiency for enterprise clients.</li>
+                    <li>Led seamless Federated Identity and Directory Services (FID) migrations, ensuring minimal downtime and maximizing new feature adoption.</li>
+                    <li>Configured Identity Correlation and Synchronization (ICS) to define identity topologies and correlation rules, ensuring accurate identity unification and real-time synchronization across sources like Active Directory and LDAP.</li>
+                    <li>Developed complex identity mapping and transformation rules in RadiantOne to accommodate custom data models, enhancing interoperability with legacy systems.</li>
+                </ul>
+            </div>
+            
+            <!-- Teaching Assistant -->
+            <div class="timeline-item">
+                <h3 class="text-lg font-semibold">Teaching Assistant</h3>
+                <div class="flex flex-wrap justify-between text-gray-600 mb-2">
+                    <span>USA</span>
+                    <span>Oct 2017 - 2019</span>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-slate-700">
+                    <li>Assisted professors in grading assignments, quizzes, and exams for Java I and Java II courses.</li>
+                    <li>Offered constructive feedback on student submissions, helping improve their coding practices and understanding of object-oriented programming principles.</li>
+                    <li>Provided one-on-one support to students, helping them with debugging, code logic, and understanding Java concepts.</li>
+                </ul>
+            </div>
+            
+            <!-- LTI -->
+            <div class="timeline-item">
+                <h3 class="text-lg font-semibold">Systems Engineer</h3>
+                <div class="flex flex-wrap justify-between text-gray-600 mb-2">
+                    <span>Larsen and Toubro Infotech (LTI) | India</span>
+                    <span>Dec 2014 – July 2017</span>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                    <li>Configured and customized ServiceNow modules such as Incident, Change Management, and Service Requests, improving workflow efficiency for enterprise clients.</li>
+                    <li>Supported team in the implementation of ServiceNow solutions for clients, including configuration, customization, workflows, script includes and testing activities.</li>
+                    <li>Managed and resolved high-volume ServiceNow tickets (Incident, Request, Problem, and Service Requests), ensuring timely resolution and SLA compliance.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Certifications & Awards -->
+        <section class="mb-8" data-aos="fade-up">
+            <h2 class="text-xl font-semibold mb-4 section-title">CERTIFICATIONS & AWARDS</h2>
+            <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                <li>Cloud Computing Certification | Open Cloud Institute (OCI) | UTSA</li>
+                <li>BIG DATA 2017 Publication award | Large Scale Data Management, UTSA | 2017</li>
+                <li>Best Presentation Award | Large Scale Data Management, UTSA | 2017</li>
+                <li>Appreciation Certificate | Recognition for contributions | Walt Disney, Larson & Toubro InfoTech</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section class="mb-8" data-aos="fade-up">
+            <h2 class="text-xl font-semibold mb-4 section-title">EDUCATION</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-semibold">Masters in Computer Science</h3>
+                    <p class="text-slate-400">The University of Texas at San Antonio (UTSA), USA</p>
+                    <p class="text-cyan-300">May 2017 – May 2019 | GPA 3.61</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold">Bachelors in Computer Engineering</h3>
+                    <p class="text-slate-600">Mumbai University, INDIA</p>
+                    <p class="text-slate-600">May 2010 - Nov 2014 | GPA 3.62</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools & Platforms -->
+        <section class="mb-8" data-aos="fade-up">
+            <h2 class="text-xl font-semibold mb-4 section-title">TOOLS AND PLATFORMS</h2>
+            <div class="flex flex-wrap">
+                <span class="skill-pill">VMware</span>
+                <span class="skill-pill">AWS</span>
+                <span class="skill-pill">Splunk</span>
+                <span class="skill-pill">Terraform</span>
+                <span class="skill-pill">Okta IAM</span>
+                <span class="skill-pill">SSO</span>
+                <span class="skill-pill">MFA</span>
+                <span class="skill-pill">RBAC</span>
+                <span class="skill-pill">SCIM</span>
+                <span class="skill-pill">SAML</span>
+                <span class="skill-pill">OAuth</span>
+                <span class="skill-pill">AWS IAM</span>
+                <span class="skill-pill">Windows</span>
+                <span class="skill-pill">Linux</span>
+                <span class="skill-pill">SQL Server</span>
+                <span class="skill-pill">Oracle</span>
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">SQL</span>
+                <span class="skill-pill">XML</span>
+                <span class="skill-pill">PowerShell CLI</span>
+                <span class="skill-pill">Google Workspace</span>
+                <span class="skill-pill">Atlassian Suite</span>
+                <span class="skill-pill">Slack</span>
+                <span class="skill-pill">Active Directory</span>
+                <span class="skill-pill">DNS</span>
+                <span class="skill-pill">DHCP</span>
+                <span class="skill-pill">TCP/IP</span>
+                <span class="skill-pill">ServiceNow</span>
+                <span class="skill-pill">Salesforce</span>
+                <span class="skill-pill">Zoho CRM</span>
+                <span class="skill-pill">Postman</span>
+                <span class="skill-pill">Google Maps API</span>
+                <span class="skill-pill">Git</span>
+            </div>
+        </section>
+
+        <!-- Key Strengths -->
+        <section data-aos="fade-up">
+            <h2 class="text-xl font-semibold mb-4 section-title">KEY STRENGTHS</h2>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="flex items-start">
+                    <i data-feather="check-circle" class="text-blue-500 mr-2 mt-1"></i>
+                    <span>IAM & Cloud Security Optimization</span>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="check-circle" class="text-blue-500 mr-2 mt-1"></i>
+                    <span>Strategic Planning & Risk Assessment</span>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="check-circle" class="text-blue-500 mr-2 mt-1"></i>
+                    <span>Identity Lifecycle Automation & Efficiency Improvements</span>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="check-circle" class="text-blue-500 mr-2 mt-1"></i>
+                    <span>IT Infrastructure & Process Automation</span>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="check-circle" class="text-blue-500 mr-2 mt-1"></i>
+                    <span>Troubleshooting & Performance Optimization</span>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="check-circle" class="text-blue-500 mr-2 mt-1"></i>
+                    <span>Collaboration & Cross-Functional Coordination</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
